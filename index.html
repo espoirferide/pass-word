@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style type="text/tailwindcss">
+    @theme{
+        --font-outfit: "Outfit", sans-serif;
+    }
+</style>
+    <title>Générateur de Mot de Passe</title>
+</head>
+<body class="font-outfit  text-[#FFC107] bg-black">
+    <section class="flex flex-col items-center justify-center mt-40">
+        <h1 class="underline text-3xl">Générez un Mot de Passe</h1>
+        <h2 class="font-medium text-2xl mt-5 text-left">Définissez les conditions...</h2> 
+    </section>
+    <section class="flex flex-col items-center gap-5 justify-center font-semibold mt-10 text-xl">
+        <div id="options " class="flex flex-col space-y-5">
+<label> <input type="checkbox" class="case w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500" value="abcedfghijklmnopqrstuvwxyz"> Caractères Miniscules </label>
+<label> <input type="checkbox" class="case w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500" value="ABCDEFGHIJKLMNOPQRSTUVWXYZ"> Caractères Majuscules </label>
+<label> <input type="checkbox" class="case w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500" value="012456789"> Caractères Numériques </label>
+<label> <input type="checkbox" class="case w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500" value="!&@=+(-_)#*$<>"> Caractères Symbôliques </label>
+        </div>
+
+<label> Nombre exact de caractères : <input type="number" class="border-[#FFC107] rounded-sm border ml-5" id="longueur" > </label>
+<button class="border-[#FFC107] border-2 bg-[#7eadbb] px-2 py-1 cursor-pointer rounded-full text-[20px] active:bg-transparent" id="go">Entrez</button>
+    </section>
+    <section class="mt-5 flex items-center justify-center">
+      <label class=" font-semibold pr-8 text-xl "> Votre Mot de Passe: <input type="text" class="ml-5" id="pasw"></label>
+    </section>
+  
+    
+    <script src="script.js" defer></script>
+</body>
+</html>
